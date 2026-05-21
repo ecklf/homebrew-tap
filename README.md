@@ -14,6 +14,24 @@ brew tap ecklf/tap
 |---------|-------------|
 | [bintrim](https://github.com/ecklf/bintrim) | CLI utility for stripping legacy x86_64 architectures from macOS universal binaries |
 
+## Casks
+
+| Cask | Description |
+|------|-------------|
+| craigslist | Quick access to your GitHub pull requests |
+
+### craigslist
+
+```bash
+brew install ecklf/tap/craigslist
+```
+
+Or after tapping:
+
+```bash
+brew install craigslist
+```
+
 ### bintrim
 
 ```bash

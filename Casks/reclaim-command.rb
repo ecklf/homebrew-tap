@@ -1,6 +1,6 @@
 cask "reclaim-command" do
-  version "1.0.0"
-  sha256 "81ec23d0d19f9d789414f25090f287ce97e88973a6ac846eaa89a4bcb8578bc6"
+  version "11.0.0"
+  sha256 "760c5511961e0a1accdc60ce4b07ee730496f8b7fd16b934316abe6b75f2e4a6"
 
   url "https://github.com/ecklf/homebrew-tap/releases/download/reclaim-command-v#{version}/reclaim-command-#{version}-macos.zip"
   name "Reclaim Command"
@@ -8,7 +8,7 @@ cask "reclaim-command" do
   homepage "https://github.com/ecklf/reclaim-command"
 
   depends_on arch: :arm64
-  depends_on macos: :tahoe
+  depends_on macos: ">= :tahoe"
 
   app "Reclaim Command.app"
 

@@ -19,7 +19,7 @@ brew tap ecklf/tap
 | Cask | Description |
 |------|-------------|
 | craigslist | Quick access to your GitHub pull requests |
-| reclaim-command | Quick app switching with Right Command |
+| recommand | Quick app switching with Right Command |
 
 ### craigslist
 
@@ -33,16 +33,16 @@ Or after tapping:
 brew install craigslist
 ```
 
-### reclaim-command
+### recommand
 
 ```bash
-brew install ecklf/tap/reclaim-command
+brew install ecklf/tap/recommand
 ```
 
 Or after tapping:
 
 ```bash
-brew install reclaim-command
+brew install recommand
 ```
 
 ### bintrim

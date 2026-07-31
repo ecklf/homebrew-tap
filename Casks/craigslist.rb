@@ -1,6 +1,6 @@
 cask "craigslist" do
   version "1.0.3"
-  sha256 "a779ea0956da8bd7ffe1c2227ef4be09c1cc411874918d043bab869256af3aba"
+  sha256 "d50120e222a067c7b66f18530cf60d05a2a8d30eb19c07cd9b682731d14a2a28"
 
   url "https://github.com/ecklf/homebrew-tap/releases/download/craigslist-v#{version}/craigslist-#{version}-macos.zip"
   name "Craigslist"

@@ -1,6 +1,6 @@
 cask "recommand" do
-  version "11.0.0"
-  sha256 "8ce3b50feee952c831033b212248a57eec4fec925638f390c3a6ca18f4c262b2"
+  version "11.0.1"
+  sha256 "40a05a741524b54a373d89f00aed79d95f38d5e700136ce73b2142fec28645a2"
 
   url "https://github.com/ecklf/homebrew-tap/releases/download/recommand-v#{version}/recommand-#{version}-macos.zip"
   name "Recommand"
